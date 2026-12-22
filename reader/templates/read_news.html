@@ -1,0 +1,130 @@
+{% extends 'index.html' %}
+<span></span>
+{% load static %}
+<span></span>
+{% block main_content %}
+<section class="read-news">
+  <div class="container">
+    <div class="d-flex gap-5">
+      <div class="news-space">
+        <h2 class="card-title">
+          What was behind the 13-year long RIL’s dispute with ONGC at KG Basin?
+          | Explained
+        </h2>
+        <p class="card-text fg-secondary">
+          Core of the dispute entailed allegations that RIL had illegally
+          siphoned off natural gas that had migrated from its block in the KG
+          Basin. RIL disputed the claim
+        </p>
+
+        <div class="news-properties d-flex gap-3 justify-content-between">
+          <div class="d-flex flex-row align-items-center">
+            <div class="avatar">
+              <img
+                class="avatar-img"
+                src="https://github.com/mdo.png"
+                alt="mdo"
+              />
+            </div>
+            <div>&nbsp;By <a href="#">Sreehari S</a></div>
+          </div>
+          <div>
+            <p class="card-text fg-secondary">Updated On: Dec 12, 2026</p>
+          </div>
+        </div>
+
+        <div class="save-share-comment-news mt-2 d-flex gap-3">
+          <a href="#"><i class="bi bi-save"></i> Save</a>
+          <a href="#"><i class="bi bi-share"></i> Share</a>
+          <a href="#comments"><i class="bi bi-chat-text"></i> Comment</a>
+        </div>
+
+        <div class="news-content mt-5">
+          <img
+            src="{% static 'img/latest/Reliance_KG.jpg' %}"
+            style="width: 100%; margin-bottom: 15px"
+            alt="Image Description"
+          />
+
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Adipisci
+            beatae consectetur, fuga similique amet blanditiis quas libero
+            veritatis animi perferendis autem ducimus cumque mollitia earum
+            perspiciatis minus, quasi ad. Eligendi.
+          </p>
+
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Consectetur, minus! Quos sed perferendis perspiciatis laborum omnis
+            nesciunt sint accusantium. Dicta officia tempore rem dolore
+            consequuntur quas error consectetur porro dolor!
+          </p>
+
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione sit
+            fuga voluptatem explicabo pariatur quia labore adipisci quisquam ad
+            nam expedita officiis, laudantium consequuntur sint sapiente
+            asperiores reiciendis. Eveniet, mollitia!
+          </p>
+
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illum rem
+            ex vitae? Totam earum, voluptatem officia a ipsa soluta dicta illum
+            qui non odio aliquam eaque porro ducimus amet nobis!
+          </p>
+
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sapiente
+            assumenda maxime praesentium sunt culpa neque? Itaque tempora
+            excepturi architecto, nemo laborum qui, eos ipsam fuga voluptate
+            facilis nam a eius!
+          </p>
+
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos cum
+            exercitationem architecto obcaecati voluptatibus animi officia,
+            doloribus assumenda in quisquam, vero ut recusandae quibusdam
+            provident eum quia? Voluptatum, molestias nemo.
+          </p>
+        </div>
+
+        <div id="comments">
+          <h4>Comments</h4>
+        </div>
+      </div>
+      <div class="other-news">
+        <div class="short-advertisement">
+          <div>
+            <p class="text-center">Advertisement</p>
+            <a href="#">
+              <img
+                src="{% static 'img/advertisement/creative-ads-coke-long-can.jpg' %}"
+                style="width: 100%"
+                alt="Advertisement Long"
+              />
+            </a>
+          </div>
+
+          <div style="margin-top: 10px">
+            <p class="text-center">Advertisement</p>
+            <a href="#">
+              <img
+                src="{% static 'img/advertisement/safari_ad_ht.jpg' %}"
+                style="width: 100%"
+                alt="Advertisement Long"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="recommended-news">
+  <div class="container">
+    <h2>Recommeded For You</h2>
+  </div>
+</section>
+
+{% endblock %}

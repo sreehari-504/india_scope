@@ -1,0 +1,38 @@
+* {
+  scroll-behavior: smooth;
+}
+
+.trending-news .card {
+  width: calc(100% / 3);
+}
+
+.latest-news .card {
+  width: calc(100% / 2);
+}
+
+.read-news .news-space {
+  width: 70%;
+}
+
+.read-news .other-news {
+  width: 30%;
+}
+
+.read-news .card-text {
+  margin-top: 10px;
+}
+
+.save-share-comment-news a {
+  border: 1px solid lightgray;
+  padding: 3px 12px;
+  font-size: 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: black;
+  transition: 0.4s all ease-in-out;
+}
+
+.save-share-comment-news a:hover {
+  cursor: pointer;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}

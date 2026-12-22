@@ -1,0 +1,95 @@
+{% load static %}
+<nav class="navbar lg:navbar-expand">
+  <div class="container-fluid">
+    <a class="navbar-brand fg-primary" href="{% url 'homepage' %}"
+      ><img src="{% static 'img/logo/header_logo.png' %}" alt="IndiaScope Logo"
+    /></a>
+    <button
+      class="btn-icon navbar-toggler"
+      type="button"
+      data-bs-toggle="drawer"
+      data-bs-target="#navbarDrawer"
+      aria-controls="navbarDrawer"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog
+      class="drawer drawer-end"
+      id="navbarDrawer"
+      aria-labelledby="navbarDrawerLabel"
+    >
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="drawer"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="drawer-body mb-2 md:mb-0">
+        <ul class="nav navbar-nav me-auto">
+          <li class="nav-item">
+            <a
+              class="nav-link active"
+              aria-current="page"
+              href="{% url 'homepage' %}"
+              >Home</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Politics</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Business</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Technology</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Sports</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Education</a>
+          </li>
+          <li class="nav-item">
+            <button
+              class="nav-link"
+              type="button"
+              data-bs-toggle="menu"
+              aria-expanded="false"
+            >
+              Others
+            </button>
+            <div class="menu">
+              <a class="menu-item" href="#">Entertainment</a>
+              <a class="menu-item" href="#">Health</a>
+              <a class="menu-item" href="#">Science</a>
+              <a class="menu-item" href="#">Crime</a>
+              <a class="menu-item" href="#">Lifestyle</a>
+              <a class="menu-item" href="#">Agriculture</a>
+              <hr class="menu-divider" />
+              <a class="menu-item" href="#">View Categories</a>
+            </div>
+          </li>
+        </ul>
+        <form class="hstack gap-2" role="search">
+          <input
+            class="form-control"
+            type="search"
+            placeholder="Search"
+            aria-label="Search"
+          />
+          <button
+            class="btn-solid btn-icon theme-secondary bg-primary"
+            type="submit"
+          >
+            <i class="bi bi-search fg-white"></i>
+          </button>
+        </form>
+        <a class="btn bg-primary fg-white" href="">Log In</a>
+      </div>
+    </dialog>
+  </div>
+</nav>
